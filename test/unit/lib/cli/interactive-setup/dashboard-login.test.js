@@ -22,7 +22,7 @@ const ServerlessSDKMock = class ServerlessSDK {
           awsAccountId: '377024778620',
           supportedRuntimes: [
             'nodejs14.x',
-            'nodejs16.x',
+            'nodejs22.x',
             'nodejs18.x',
             'python3.7',
             'python3.8',
@@ -127,7 +127,7 @@ describe('test/unit/lib/cli/interactive-setup/dashboard-login.test.js', function
     });
     const context = {
       serviceDir: process.cwd(),
-      configuration: { provider: { name: 'aws', runtime: 'nodejs16.x' } },
+      configuration: { provider: { name: 'aws', runtime: 'nodejs22.x' } },
       configurationFilename: 'serverless.yml',
       options: {},
       initial: {},
@@ -151,7 +151,7 @@ describe('test/unit/lib/cli/interactive-setup/dashboard-login.test.js', function
     });
     const context = {
       serviceDir: process.cwd(),
-      configuration: { provider: { name: 'aws', runtime: 'nodejs16.x' } },
+      configuration: { provider: { name: 'aws', runtime: 'nodejs22.x' } },
       configurationFilename: 'serverless.yml',
       options: { org: 'someorg' },
       initial: {},
@@ -172,7 +172,7 @@ describe('test/unit/lib/cli/interactive-setup/dashboard-login.test.js', function
     });
     const context = {
       serviceDir: process.cwd(),
-      configuration: { org: 'someorg', provider: { name: 'aws', runtime: 'nodejs16.x' } },
+      configuration: { org: 'someorg', provider: { name: 'aws', runtime: 'nodejs22.x' } },
       configurationFilename: 'serverless.yml',
       options: {},
       initial: {},
@@ -196,7 +196,7 @@ describe('test/unit/lib/cli/interactive-setup/dashboard-login.test.js', function
     });
     const context = {
       serviceDir: process.cwd(),
-      configuration: { provider: { name: 'aws', runtime: 'nodejs16.x' } },
+      configuration: { provider: { name: 'aws', runtime: 'nodejs22.x' } },
       configurationFilename: 'serverless.yml',
       options: {},
       initial: {},

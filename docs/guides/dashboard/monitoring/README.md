@@ -98,7 +98,7 @@ See the SDK documentation for Node and Python for details:
 Serverless Framework's Monitoring & Observability features currently support the following AWS Lambda Runtimes:
 
 - nodejs14.x
-- nodejs16.x
+- nodejs22.x
 - nodejs18.x
 - python3.8
 - python3.9
